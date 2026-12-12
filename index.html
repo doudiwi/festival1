@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المهرجان العربي الأول للإبداع الذكي</title>
+<style>
+:root{--teal:#087f75;--deep:#123f47;--gold:#c49a45;--ink:#19383d;--muted:#60757a;--bg:#f5f9f7;--line:#dce8e3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+.hero{background:linear-gradient(130deg,#103f48,#087f75 65%,#19a18d);color:#fff;text-align:center;padding:58px 18px 66px;position:relative;overflow:hidden}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #ffffff25;border-radius:50%;width:370px;height:370px}.hero:before{right:-150px;top:-250px}.hero:after{left:-130px;bottom:-300px}
+.hero-in{position:relative;z-index:1;max-width:950px;margin:auto}.eyebrow{color:#f0dcae;margin:0 0 8px;font-weight:bold}
+h1{font-size:clamp(2rem,5vw,3.5rem);line-height:1.45;margin:0}.slogan{font-size:clamp(1.3rem,3vw,2rem);font-weight:bold;color:#ffe3a6;margin:8px 0 18px}
+.lead{max-width:800px;margin:auto;color:#eef8f5;font-size:1.04rem}
+.org-wrap{max-width:1080px;margin:-26px auto 0;padding:0 16px;position:relative;z-index:2}.org{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 10px 28px #123f4712;text-align:center}.org small{display:block;color:var(--gold);font-weight:bold;margin-bottom:8px}.org-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.org-grid div{font-weight:bold;padding:8px;border-left:1px solid var(--line)}.org-grid div:last-child{border:0}
+nav{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 3px 12px #173b3510}
+.nav-inner{max-width:1100px;margin:auto;padding:10px 14px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:thin}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font-weight:bold;font-size:.93rem;padding:9px 15px;border-radius:30px;border:1px solid transparent;transition:.2s}
+nav a:hover,nav a:focus{background:#e5f3ee;border-color:#b9d9ce;color:var(--teal);outline:none}
+main{max-width:1100px;margin:42px auto;padding:0 18px}.section{scroll-margin-top:85px;margin:0 0 55px}
+.head{text-align:center;margin-bottom:24px}.head h2{color:var(--teal);font-size:1.8rem;margin:0 0 4px}.head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;box-shadow:0 5px 18px #163d3508}
+.card h3{margin:0 0 8px;color:var(--teal);font-size:1.25rem}.card p{margin:0;color:var(--muted)}
+.axis-top{display:flex;align-items:center;gap:13px;margin-bottom:8px}.ico{width:54px;height:54px;display:grid;place-items:center;border-radius:14px;background:#e7f4ef;font-size:1.7rem;flex-shrink:0}
+.axis:nth-child(2) .ico{background:#fbf1df}.axis:nth-child(3) .ico{background:#edf0fa}.axis:nth-child(4) .ico{background:#f6eaf0}
+.pill{display:inline-block;border-radius:30px;padding:4px 11px;background:#e8f4ef;color:var(--teal);font-size:.82rem;font-weight:bold;margin:5px 0}
+.note{background:#edf6f2;border-right:4px solid var(--teal);padding:14px 17px;border-radius:10px;margin-top:17px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{background:#fff;border:1px solid var(--line);border-radius:14px;text-align:center;padding:18px}.stat b{display:block;font-size:2rem;color:var(--teal)}.stat span{color:var(--muted);font-size:.9rem}
+.program{display:grid;grid-template-columns:1fr 1fr;gap:18px}.day{background:#fff;border:1px solid var(--line);border-radius:17px;overflow:hidden}.day-title{background:var(--deep);color:white;padding:16px 20px}.day-title h3{margin:0;font-size:1.3rem}.day-title p{margin:2px 0 0;color:#dceee9}.day ul{list-style:none;margin:0;padding:8px 20px 18px}.day li{padding:12px 0;border-bottom:1px solid var(--line)}.day li:last-child{border:0}.time{color:var(--gold);font-weight:bold;display:inline-block;min-width:105px}
+.criteria{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:15px;padding:8px}
+table{border-collapse:collapse;width:100%;min-width:570px}th,td{text-align:right;padding:13px 15px;border-bottom:1px solid var(--line)}th{background:#edf6f2;color:var(--teal)}tfoot td{font-weight:bold;background:#f7faf8}
+.requirements{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.req{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}.req h3{margin:0 0 7px;color:var(--teal)}.req ul{margin:0;padding-right:20px;color:var(--muted)}
+.vision{background:var(--deep);color:#fff;border-radius:20px;padding:30px;text-align:center}.vision h2{color:#f1d69d;margin:0 0 8px}.vision p{max-width:850px;margin:auto;color:#edf7f4}
+footer{text-align:center;padding:26px 15px;color:var(--muted)}
+@media(max-width:720px){.org-grid,.cards,.program,.requirements{grid-template-columns:1fr}.org-grid div{border-left:0;border-bottom:1px solid var(--line)}.org-grid div:last-child{border:0}.stats{grid-template-columns:repeat(2,1fr)}main{margin-top:32px}.card{padding:18px}}
+@media print{nav{position:static}.hero,.day-title,.vision{-webkit-print-color-adjust:exact;print-color-adjust:exact}.card,.day{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-in">
+  <p class="eyebrow">تظاهرة عربية للإبداع والابتكار الدامج</p>
+  <h1>المهرجان العربي الأول<br>للإبداع الذكي</h1>
+  <div class="slogan">الإبداع حق للجميع</div>
+  <p class="lead">مسابقة عربية تفتح فضاءات الإبداع أمام الأطفال والشباب والمربين، وتحتفي بالمواهب وتدعم توظيف الذكاء الاصطناعي والتكنولوجيات الرقمية في إنتاج أعمال أصيلة ودامجة.</p>
+ </div>
+</header>
+<div class="org-wrap"><div class="org"><small>تنظيم</small><div class="org-grid">
+ <div>المنظمة العربية للتربية والثقافة والعلوم (الألكسو)</div>
+ <div>كرسي الألكسو للتربية والعلوم والثقافة الدامجة</div>
+ <div>الجمعية التونسية للمبادرات التربوية</div>
+</div></div></div>
+
+<nav aria-label="القائمة الرئيسية"><div class="nav-inner">
+ <a href="#about">التعريف</a><a href="#categories">الفئات</a><a href="#axes">المحاور</a><a href="#program">البرنامج</a><a href="#criteria">معايير التقييم</a><a href="#requirements">المتطلبات</a><a href="#goals">الأهداف</a>
+</div></nav>
+
+<main>
+<section id="about" class="section">
+ <div class="head"><h2>عن المهرجان</h2><p>مسابقة عربية للإبداع والابتكار والتكنولوجيا الدامجة</p></div>
+ <div class="card"><p>المهرجان العربي الأول للإبداع الذكي مبادرة عربية تنافسية تهدف إلى اكتشاف الطاقات الإبداعية وتنميتها لدى الأشخاص ذوي الإعاقة وغير ذوي الإعاقة، من خلال تحديات إنتاجية في مجالات الصوت والفنون والكتابة والصورة. يقوم المهرجان على مبدأ تكافؤ الفرص، وإتاحة وسائل النفاذ والدعم المناسبة لكل مشارك.</p></div>
+</section>
+
+<section id="categories" class="section">
+ <div class="head"><h2>الفئات المشاركة</h2><p>المشاركة مفتوحة للجميع، مع مراعاة الفروق العمرية واحتياجات النفاذ</p></div>
+ <div class="cards">
+  <article class="card"><div class="axis-top"><div class="ico">🧒</div><div><h3>الأطفال</h3><span class="pill">فئة الأطفال</span></div></div><p>الأطفال من مختلف الأعمار والقدرات، مع توفير المرافقة والتيسيرات الملائمة.</p></article>
+  <article class="card"><div class="axis-top"><div class="ico">🧑‍🎓</div><div><h3>الشباب</h3><span class="pill">فئة الشباب</span></div></div><p>الشباب الراغبون في إبراز مهاراتهم وإنتاج أعمال إبداعية وتقنية.</p></article>
+  <article class="card"><div class="axis-top"><div class="ico">👩‍🏫</div><div><h3>المربّون</h3><span class="pill">فئة المربين</span></div></div><p>المربون والمعلمون والمختصون في التربية والتأطير، لإبراز إبداعاتهم وممارساتهم الدامجة.</p></article>
+ </div>
+ <p class="note">يمكن تنظيم التقييم والجوائز بصورة منفصلة حسب الفئات العمرية أو فئة المربين، حتى تكون المنافسة منصفة.</p>
+</section>
+
+<section id="axes" class="section">
+ <div class="head"><h2>محاور المسابقة الأربعة</h2><p>أربع قاعات، في كل قاعة 15 مشاركاً</p></div>
+ <div class="cards">
+  <article class="card axis"><div class="axis-top"><div class="ico">🎙️</div><div><h3>صوتي الذكي</h3><span class="pill">الإبداع الصوتي</span></div></div><p>قصص صوتية، بودكاست، إلقاء، حكايات، ومحتوى صوتي مبتكر.</p></article>
+  <article class="card axis"><div class="axis-top"><div class="ico">🎨</div><div><h3>ريشتي الذكية</h3><span class="pill">الإبداع الفني والبصري</span></div></div><p>رسم رقمي، لوحات، تصميم، ملصقات، وشخصيات وقصص مصورة.</p></article>
+  <article class="card axis"><div class="axis-top"><div class="ico">✍️</div><div><h3>قلمي الذكي</h3><span class="pill">الإبداع الأدبي</span></div></div><p>قصص، نصوص، شعر، سيناريوهات، وحكايات رقمية.</p></article>
+  <article class="card axis"><div class="axis-top"><div class="ico">📸</div><div><h3>عدستي الذكية</h3><span class="pill">الإبداع المرئي</span></div></div><p>تصوير، فيديوهات، أفلام قصيرة، قصص مرئية ومحتوى متحرك.</p></article>
+ </div>
+ <p class="note">تُتاح المحاور للجميع دون ربطها حصرياً بنوع إعاقة محدد. يختار المشارك المجال الذي يناسب اهتمامه، وتُوفّر له أدوات النفاذ والتواصل المناسبة.</p>
+</section>
+
+<section id="program" class="section">
+ <div class="head"><h2>البرنامج الزمني للمهرجان</h2><p>يومان يجمعان بين التكوين والتطبيق والإنتاج</p></div>
+ <div class="program">
+  <article class="day">
+   <div class="day-title"><h3>اليوم الأول: التكوين والتأهيل</h3><p>التعرّف إلى الأدوات واكتساب المهارات</p></div>
+   <ul>
+    <li><span class="time">09:00 – 09:30</span> استقبال المشاركين والتسجيل والتوجيه إلى القاعات.</li>
+    <li><span class="time">09:30 – 10:00</span> الافتتاح والتعريف بالمهرجان ومحاور المسابقة.</li>
+    <li><span class="time">10:00 – 11:00</span> جلسة مشتركة: الذكاء الاصطناعي والإبداع الرقمي الدامج.</li>
+    <li><span class="time">11:00 – 11:15</span> استراحة.</li>
+    <li><span class="time">11:15 – 12:45</span> ورشات تكوينية متوازية حسب القاعات الأربع.</li>
+    <li><span class="time">12:45 – 13:30</span> استراحة غداء.</li>
+    <li><span class="time">13:30 – 14:30</span> تطبيقات موجهة وتجريب الأدوات والوسائل المساعدة.</li>
+    <li><span class="time">14:30 – 15:00</span> شرح تحديات اليوم الثاني وشروط تسليم الأعمال.</li>
+   </ul>
+  </article>
+  <article class="day">
+   <div class="day-title"><h3>اليوم الثاني: التطبيق والإنتاج</h3><p>إنجاز الأعمال وعرضها والتنافس عليها</p></div>
+   <ul>
+    <li><span class="time">09:00 – 09:15</span> استقبال المشاركين وتذكير بالتحديات.</li>
+    <li><span class="time">09:15 – 11:00</span> انطلاق المسابقة: تصميم وإنتاج الأعمال في القاعات.</li>
+    <li><span class="time">11:00 – 11:15</span> استراحة.</li>
+    <li><span class="time">11:15 – 12:45</span> استكمال الإنتاج والتحسين والمراجعة.</li>
+    <li><span class="time">12:45 – 13:30</span> استراحة غداء.</li>
+    <li><span class="time">13:30 – 14:30</span> تسليم الأعمال وعرض نماذج من الإنتاجات.</li>
+    <li><span class="time">14:30 – 15:15</span> تقييم لجنة التحكيم ومداولاتها.</li>
+    <li><span class="time">15:15 – 16:00</span> إعلان النتائج وتوزيع الجوائز وشهادات المشاركة والاختتام.</li>
+   </ul>
+  </article>
+ </div>
+ <p class="note">الأوقات المقترحة قابلة للتعديل حسب مكان تنظيم المهرجان وعدد المشاركين واحتياجاتهم، مع تخصيص فترات راحة مرنة عند الضرورة.</p>
+</section>
+
+<section id="criteria" class="section">
+ <div class="head"><h2>معايير التقييم والتحكيم</h2><p>شبكة موحدة من 100 نقطة، مع تكييفها حسب طبيعة كل محور</p></div>
+ <div class="criteria"><table>
+  <thead><tr><th>المعيار</th><th>ما الذي يتم تقييمه؟</th><th>النقاط</th></tr></thead>
+  <tbody>
+   <tr><td>الأصالة والإبداع</td><td>جدة الفكرة والخيال والتميّز في المعالجة.</td><td>25</td></tr>
+   <tr><td>الفكرة والرسالة</td><td>وضوح الهدف والقيمة التعليمية أو الفنية أو الإنسانية.</td><td>20</td></tr>
+   <tr><td>توظيف التكنولوجيا والذكاء الاصطناعي</td><td>ملاءمة الأدوات المستخدمة ووعي المشارك بدورها.</td><td>20</td></tr>
+   <tr><td>جودة المنتوج</td><td>التنفيذ والوضوح والترابط واللمسات النهائية.</td><td>20</td></tr>
+   <tr><td>المشاركة والجهد الشخصي</td><td>مساهمة المشارك واختياراته وتطوره خلال الإنجاز.</td><td>15</td></tr>
+  </tbody>
+  <tfoot><tr><td colspan="2">المجموع</td><td>100</td></tr></tfoot>
+ </table></div>
+ <p class="note">تُراعى وسائل التعبير والتواصل والتكنولوجيا المساعدة، ولا تُخصم نقاط بسبب الإعاقة أو الحاجة إلى دعم أو اختلاف طريقة الإنجاز. ويُطلب الإفصاح عن مساهمة أدوات الذكاء الاصطناعي بوضوح.</p>
+</section>
+
+<section id="requirements" class="section">
+ <div class="head"><h2>المتطلبات والتجهيزات</h2><p>تجهيز القاعات وتوفير بيئة آمنة وميسّرة</p></div>
+ <div class="requirements">
+  <article class="req"><h3>تجهيزات مشتركة</h3><ul><li>حاسوب أو جهاز لوحي لكل مشارك أو لكل مجموعة عمل.</li><li>اتصال مستقر بالإنترنت ومقابس كهربائية.</li><li>شاشة عرض وجهاز عرض في كل قاعة.</li><li>حسابات وأدوات رقمية جاهزة ومجرّبة مسبقاً.</li></ul></article>
+  <article class="req"><h3>وسائل النفاذ والدعم</h3><ul><li>قارئات شاشة وتكبير وتباين مناسب.</li><li>ترجمة أو تواصل بلغة الإشارة عند الحاجة.</li><li>لوحات تواصل بديل وأدوات تحكم مساعدة.</li><li>مرافقون ومختصون حسب احتياجات المشاركين.</li></ul></article>
+  <article class="req"><h3>فريق التأطير</h3><ul><li>منشط لكل قاعة ومساعد تقني.</li><li>مرافق أو مختص في التربية الدامجة.</li><li>لجنة تحكيم مختصة ومتعددة المجالات.</li><li>فريق استقبال وتنظيم وتوثيق.</li></ul></article>
+  <article class="req"><h3>شروط المشاركة</h3><ul><li>التسجيل المسبق واختيار محور واحد.</li><li>تقديم عمل أصيل ضمن تحدي المسابقة.</li><li>احترام حقوق الملكية الفكرية والخصوصية.</li><li>الموافقة على توثيق وعرض العمل وفق ضوابط واضحة.</li></ul></article>
+ </div>
+</section>
+
+<section id="goals" class="section">
+ <div class="vision"><h2>رسالتنا وأهدافنا</h2><p>ترسيخ حق الجميع في الإبداع، واكتشاف المواهب، وتمكين الأطفال والشباب والمربين من أدوات العصر، وتعزيز ثقافة عربية دامجة تجعل الاختلاف مصدر ثراء والذكاء الاصطناعي وسيلة لفتح آفاق جديدة أمام كل مبدع.</p></div>
+ <div class="stats" style="margin-top:18px">
+  <div class="stat"><b>4</b><span>قاعات ومحاور</span></div>
+  <div class="stat"><b>15</b><span>مشاركاً بكل قاعة</span></div>
+  <div class="stat"><b>60</b><span>مشاركاً في الدورة</span></div>
+  <div class="stat"><b>2</b><span>يومان من الفعاليات</span></div>
+ </div>
+</section>
+</main>
+<footer>المهرجان العربي الأول للإبداع الذكي · الإبداع حق للجميع</footer>
+</body>
+</html>
